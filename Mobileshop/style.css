@@ -1,0 +1,32 @@
+h1{
+    text-align: center;
+    color: brown;
+    font-size: 50px;
+}
+
+p{
+    text-align: center;
+    font-size: 20px;
+    width: 600px;
+    height: auto;
+    padding: 60px;
+    margin:auto;
+    border: 2px solid;
+
+
+}
+img{
+ 
+    border: 2px solid;
+    display: flex;
+    margin: auto;
+}
+li{
+   font-size: 30px;
+   color: red;
+   margin: 5px;
+   padding: 5px;
+
+
+}
+ 
