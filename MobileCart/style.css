@@ -1,0 +1,37 @@
+h1{
+    text-align: center;
+    color: #2e001b;
+    background-color: aliceblue;
+    padding: 5px;
+    border: 2px solid;
+    margin-left: 600px;
+    margin-right: 600px;
+ 
+}
+img{
+
+border: 2px solid;
+display: flex;
+margin: auto;
+padding: 5px;
+background-color: aliceblue;
+
+
+}
+
+p{
+
+text-align: center;
+border: 2px solid black;
+color: #FFFFFF;
+padding: 5px;
+margin-left: 400px;
+margin-right: 400px;
+
+}
+body{
+    background-color: #414141
+    
+    
+
+}

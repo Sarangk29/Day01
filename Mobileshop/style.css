@@ -20,6 +20,7 @@ img{
     border: 2px solid;
     display: flex;
     margin: auto;
+    padding: 10px;
 }
 li{
    font-size: 30px;
